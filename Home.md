@@ -5,7 +5,7 @@ Welcome to the StoaCalculator wiki!
 * https://stoacommunity.com
 
 # Usage of library
-` python
+``` python
 import stoacalculator
 
 # Basic Aritmethic
@@ -62,4 +62,5 @@ import numpy as np
 x = Symbol('x')
 # Now the usage of this module
 stoacalculator.derivatives(sin(x)+exp(x)*log(x))
-stoacalculator.integrals(sin(x)+exp(x)*log(x))`
+stoacalculator.integrals(sin(x)+exp(x)*log(x))
+```
