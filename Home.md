@@ -1,6 +1,6 @@
 Welcome to the StoaCalculator wiki!
 
-
-***Developer Info
+***
+# Developer Info
 * https://jorgeeldis.me
 * https://stoacommunity.com
